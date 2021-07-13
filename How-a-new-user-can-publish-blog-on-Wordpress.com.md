@@ -24,6 +24,7 @@ WordPress is a powerful blogging tool with a wide range of features. WordPress i
  1. Sign Up with Wordpress.com 
 
       a) URL: www.wordpress.com <insert first screenshot> 
+         https://github.com/laxmiunni/Create-Wordpress-Blog-site/blob/main/Pic1.png
 
       b) Create your account with email id <insert second screenshot)
 
